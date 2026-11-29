@@ -201,6 +201,13 @@
           "materials": [
             "7-kvalifikacionnye-gruppy-lecture"
           ]
+        },
+        {
+          "id": "8-elektrobezopasnost",
+          "name": "Изучение правил техники электробезопасности",
+          "materials": [
+            "8-elektrobezopasnost-lecture"
+          ]
         }
       ]
     },
@@ -605,6 +612,13 @@
       "name": "Лекция",
       "description": "Квалификационные группы I–V, порядок допуска, организация рабочего места, плакаты и средства защиты",
       "file": "content/groups/1eo-24/mdk-04-02/semester-3/7-kvalifikacionnye-gruppy/Лекция.html"
+    },
+    {
+      "id": "8-elektrobezopasnost-lecture",
+      "type": "lecture",
+      "name": "Лекция",
+      "description": "Правила электробезопасности: действие тока, технические и организационные меры, средства защиты и первая помощь",
+      "file": "content/groups/1eo-24/mdk-04-02/semester-3/8-elektrobezopasnost/Лекция.html"
     },
     {
       "id": "3-avtomaticheskiy-vyklyuchatel-practice",
