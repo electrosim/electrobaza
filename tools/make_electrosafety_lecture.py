@@ -139,6 +139,10 @@ def build():
                  "становятся причиной электротравм.</p>")
     lines.append("</section>")
 
+    rel = "content/groups/1eo-24/mdk-04-02/semester-3/8-elektrobezopasnost"
+    lines.append(f'<p><a href="{rel}/docs/Лекция — Изучение правил техники электробезопасности.docx">'
+                 "Скачать лекцию в Word (.docx)</a></p>")
+
     os.makedirs(TOPIC, exist_ok=True)
     with open(HTML, "w", encoding="utf-8", newline="\n") as fh:
         fh.write("\n".join(lines) + "\n")
