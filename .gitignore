@@ -6,3 +6,6 @@ Thumbs.db
 content/**/docs/Ответы*.docx
 tools/make_test_answers.py
 
+
+# служебные файлы Python
+__pycache__/
