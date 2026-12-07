@@ -72,6 +72,13 @@
           "materials": [
             "4-opressovka-gilzami-practice"
           ]
+        },
+        {
+          "id": "5-otkrytaya-elektroprovodka",
+          "name": "Монтаж открытой электропроводки",
+          "materials": [
+            "5-otkrytaya-elektroprovodka-lecture"
+          ]
         }
       ]
     },
@@ -570,6 +577,13 @@
       "name": "Практическая работа",
       "description": "Восемь вариантов: подбор гильзы, длина зачистки, число обжимов, изоляция и контроль соединения",
       "file": "content/groups/1me-25/mdk-05-01/4-opressovka-gilzami/Практическая работа.html"
+    },
+    {
+      "id": "5-otkrytaya-elektroprovodka-lecture",
+      "type": "lecture",
+      "name": "Лекция",
+      "description": "Открытая электропроводка: способы прокладки, материалы, требования, порядок монтажа и контроль",
+      "file": "content/groups/1me-25/mdk-05-01/5-otkrytaya-elektroprovodka/Лекция.html"
     },
     {
       "id": "1-informacionnye-resursy-lecture",
