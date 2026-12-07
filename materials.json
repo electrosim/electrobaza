@@ -243,6 +243,13 @@
           "materials": [
             "3-organizaciya-truda-lecture"
           ]
+        },
+        {
+          "id": "4-opressovka-gilzami",
+          "name": "Опрессовка гильзами и изоляция соединений",
+          "materials": [
+            "4-opressovka-gilzami-practice"
+          ]
         }
       ]
     },
