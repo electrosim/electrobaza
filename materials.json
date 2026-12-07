@@ -150,6 +150,13 @@
           "materials": [
             "2-montazh-i-remont-svetilnikov-lecture"
           ]
+        },
+        {
+          "id": "3-magnitnyy-puskatel",
+          "name": "Устройство и принцип действия магнитного пускателя",
+          "materials": [
+            "5-magnitnyy-puskatel-lecture"
+          ]
         }
       ]
     },
