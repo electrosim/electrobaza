@@ -398,6 +398,13 @@
           "materials": [
             "4-kontrolnaya-sinusoidalnyy-tok-test"
           ]
+        },
+        {
+          "id": "5-semestrovaya-rabota",
+          "name": "Семестровая работа по электротехнике и электронике",
+          "materials": [
+            "5-semestrovaya-rabota-semester"
+          ]
         }
       ]
     }
@@ -696,6 +703,13 @@
       "name": "Контрольная работа",
       "description": "Четыре варианта: три теоретических вопроса и две задачи на параметры синусоидального тока",
       "file": "content/groups/1a-25-3a-26-11/op-03/4-kontrolnaya-sinusoidalnyy-tok/Контрольная работа.html"
+    },
+    {
+      "id": "5-semestrovaya-rabota-semester",
+      "type": "semester",
+      "name": "Семестровая работа",
+      "description": "Четыре варианта по пять вопросов: электрический ток и цепи, конденсаторы, законы Кирхгофа, электромагнетизм и переменный ток",
+      "file": "content/groups/1a-25-3a-26-11/op-03/5-semestrovaya-rabota/Семестровая работа.html"
     }
   ]
 }
