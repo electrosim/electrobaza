@@ -128,6 +128,13 @@
           "materials": [
             "6-shemy-podklyucheniya-lecture"
           ]
+        },
+        {
+          "id": "7-kvartirnye-elektricheskie-shchity",
+          "name": "Электрические щиты",
+          "materials": [
+            "7-kvartirnye-elektricheskie-shchity-lecture"
+          ]
         }
       ]
     },
@@ -724,6 +731,13 @@
       "name": "Расчётно-графическая работа",
       "description": "Четыре варианта: группы нагрузок, расчёт токов, выбор кабеля и автомата, планы квартир. Документ Word (.docx)",
       "file": "content/groups/1eo-25/mdk-04-01/5-rgr-elektroprovodka/docs/Расчётно-графическая работа — Группы нагрузок и электропроводка.docx"
+    },
+    {
+      "id": "7-kvartirnye-elektricheskie-shchity-lecture",
+      "type": "lecture",
+      "name": "Лекция",
+      "description": "Электрические щиты: назначение, классификация, конструкция, аппараты, защиты, монтаж и эксплуатация",
+      "file": "content/groups/1me-25/mdk-05-02/7-kvartirnye-elektricheskie-shchity/Лекция.html"
     }
   ]
 }
