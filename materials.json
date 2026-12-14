@@ -257,6 +257,13 @@
           "materials": [
             "4-opressovka-gilzami-practice"
           ]
+        },
+        {
+          "id": "5-rgr-elektroprovodka",
+          "name": "Группы нагрузок и электропроводка квартиры",
+          "materials": [
+            "5-rgr-elektroprovodka-docx"
+          ]
         }
       ]
     },
@@ -710,6 +717,13 @@
       "name": "Семестровая работа",
       "description": "Четыре варианта по пять вопросов: электрический ток и цепи, конденсаторы, законы Кирхгофа, электромагнетизм и переменный ток",
       "file": "content/groups/1a-25-3a-26-11/op-03/5-semestrovaya-rabota/Семестровая работа.html"
+    },
+    {
+      "id": "5-rgr-elektroprovodka-docx",
+      "type": "file",
+      "name": "Расчётно-графическая работа",
+      "description": "Четыре варианта: группы нагрузок, расчёт токов, выбор кабеля и автомата, планы квартир. Документ Word (.docx)",
+      "file": "content/groups/1eo-25/mdk-04-01/5-rgr-elektroprovodka/docs/Расчётно-графическая работа — Группы нагрузок и электропроводка.docx"
     }
   ]
 }

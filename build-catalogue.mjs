@@ -1,5 +1,5 @@
 import { readFile, writeFile } from "node:fs/promises";
-import { dirname, join } from "node:path";
+import { dirname, extname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = dirname(fileURLToPath(import.meta.url));
@@ -9,7 +9,13 @@ const content = {};
 
 for (const material of catalogue.materials) {
   if (!material.file) continue;
-  content[material.id] = await readFile(join(root, material.file), "utf8");
+  if (extname(material.file).toLowerCase() === ".html") {
+    content[material.id] = await readFile(join(root, material.file), "utf8");
+    continue;
+  }
+  // Материал только в формате Word (или другой скачиваемый файл): вместо текста
+  // показываем в читалке ссылку на скачивание.
+  content[material.id] = `<section><p>Материал доступен для скачивания в формате Word (.docx).</p><p><a class="button" href="${encodeURI(material.file)}" download>Скачать работу в Word (.docx)</a></p></section>`;
 }
 
 const output = [
